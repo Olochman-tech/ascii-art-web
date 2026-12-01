@@ -1,22 +1,92 @@
 # ASCII Art Web
 
-## Description
+A browser-based ASCII art generator built with Go. Users can enter text, select an artistic banner style, and generate ASCII art directly from a web interface.
 
-ASCII Art Web is a Go web application that converts user-entered text into ASCII art. It offers three built-in styles: `standard`, `shadow`, and `thinkertoy`. The renderer and character patterns are included; no external banner files or previous CLI project are required.
+## Features
 
-## Authors
+- Generate ASCII art from user-entered text.
+- Three built-in banner styles:
+  - Standard
+  - Shadow
+  - Thinkertoy
+- Simple browser-based interface.
+- Input validation and error handling.
+- Built-in character patterns; no external banner files required.
+- Automated tests for the rendering functionality.
 
-Add your name and team members' names here.
+## Technologies Used
 
-## Usage
+- Go 1.22+
+- HTML
+- CSS
+- Go `net/http`
+- Go `html/template`
+- Go testing package
 
-1. Install Go 1.22 or later.
-2. Open a terminal in this project directory.
-3. Run tests: `go test ./...`
-4. Start the server: `go run .`
-5. Open `http://localhost:8080` in your browser.
-6. Enter text, select a banner style, and submit.
+## Getting Started
 
-## Implementation details
+### Prerequisites
 
-The application uses Go's standard `net/http` package for routing and form processing, and `html/template` to render the page. The renderer uses built-in 5-by-7 glyphs to form seven-line ASCII art. Lowercase letters are converted to uppercase. It supports A-Z, 0-9, spaces, and common punctuation. Unsupported characters and invalid banner names return errors. Only the Go standard library is used.
+Install Go version 1.22 or later.
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Olochman-tech/ascii-art-web.git
+```
+
+Navigate into the project directory:
+
+```bash
+cd ascii-art-web
+```
+
+### Run the Application
+
+Start the web server:
+
+```bash
+go run .
+```
+
+Open your browser and visit:
+
+```text
+http://localhost:8080
+```
+
+Enter your text, select a banner style, and submit the form to generate ASCII art.
+
+## Running Tests
+
+Run the automated tests with:
+
+```bash
+go test ./...
+```
+
+## Implementation Details
+
+The application uses Go's standard `net/http` package to handle HTTP requests and form submissions.
+
+The `html/template` package is used to render the web interface.
+
+The ASCII art renderer uses built-in 5-by-7 character glyphs to generate seven-line output. Lowercase letters are converted to uppercase.
+
+Supported characters include letters A-Z, digits 0-9, spaces, and common punctuation.
+
+Invalid banner names and unsupported characters are handled through error responses.
+
+The application uses only the Go standard library and does not require external dependencies.
+
+## Author
+
+**Abu Oloche Samuel**
+
+GitHub: https://github.com/Olochman-tech
+
+## Project Purpose
+
+This project demonstrates practical experience with Go web development, HTTP request handling, HTML templating, input validation, error handling, and automated testing.
